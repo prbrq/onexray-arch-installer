@@ -1,7 +1,7 @@
 # Maintainer: Arkady Chelyadnikov <prbrq at ya dot ru>
 
 pkgname=onexray-bin
-pkgver=26.10.3
+pkgver=26.11.5
 pkgrel=1
 pkgdesc='Cross-platform Xray-core client with TUN mode, smart routing and JSON configuration import'
 arch=('x86_64' 'aarch64')
@@ -20,9 +20,9 @@ _gh="https://github.com/YuanDevTeam/OneXray/releases/download/v${pkgver}"
 # The upstream package names (x86_64 / aarch64) match Arch's $CARCH.
 source_x86_64=("${_gh}/OneXray-linux-x86_64.deb" "onexray-caps.hook")
 source_aarch64=("${_gh}/OneXray-linux-aarch64.deb" "onexray-caps.hook")
-sha256sums_x86_64=('fdb40a7018a9b2ab2890375602eee956f7715a997a58d9e8a053fdca4fceca79'
+sha256sums_x86_64=('3fc57a9f202c56c9a822c33db8c815919f53e7fae90f44a9bde3dfc3000f2134'
                    '7904b4dca61048f21336f604ffa834e2eba0160fde8868cef9bbc3207616a5b9')
-sha256sums_aarch64=('5c5fd680d5d4cf3f8573855403bceab46c31ad76633a0d6fd317a961896c00af'
+sha256sums_aarch64=('b2ca41b080a68dc3c3bf657c3c36b817d87b7951cafe3fb033cb133b8ea3804e'
                     '7904b4dca61048f21336f604ffa834e2eba0160fde8868cef9bbc3207616a5b9')
 
 package() {
